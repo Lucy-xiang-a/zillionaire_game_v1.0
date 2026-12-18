@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Zillionaire v1.0</title>
+  <desc id="desc">A tabletop city game with an illustrated die, a pawn and gold coins.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fffcf5"/>
+      <stop offset="1" stop-color="#f9ddba"/>
+    </linearGradient>
+    <linearGradient id="orange" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffb36b"/>
+      <stop offset="1" stop-color="#ed7437"/>
+    </linearGradient>
+    <linearGradient id="die" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fffdf9"/>
+      <stop offset="1" stop-color="#fae4ce"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#cc864f" stroke-opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="1196" height="396" rx="35" fill="url(#paper)" stroke="#ebcaa9" stroke-width="4"/>
+  <path d="M605 3H1163Q1197 3 1197 37V363Q1197 397 1163 397H507Z" fill="#f7cfa6" opacity=".34"/>
+  <path d="M619 28H1148Q1174 28 1174 54V346Q1174 372 1148 372H574Z" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="64" y="62" width="130" height="37" rx="18.5" fill="#823818"/>
+    <text x="129" y="86" fill="#fff7eb" font-size="15" font-weight="700" letter-spacing="2" text-anchor="middle">EDITION 1.0</text>
+    <text x="59" y="193" fill="#42291d" font-size="85" font-weight="900" letter-spacing="-4">ZILLIONAIRE</text>
+    <text x="66" y="240" fill="#754120" font-size="24" font-weight="700" letter-spacing="4">THE 3D PROPERTY GAME</text>
+    <path d="M64 272H543" stroke="#d3a17b" stroke-width="2" stroke-dasharray="5 9"/>
+    <text x="65" y="318" fill="#6f3b25" font-size="19" font-weight="700" letter-spacing=".5">Roll the dice. Build your fortune.</text>
+  </g>
+  <ellipse cx="907" cy="339" rx="237" ry="27" fill="#75411e" opacity=".13"/>
+  <path d="M662 257l199-142a27 27 0 0 1 30-2l223 111q20 11 19 29v16q-1 11-15 19l-198 76a34 34 0 0 1-26-1l-229-79q-17-7-17-19v-16z" fill="#bc754c"/>
+  <path d="M662 238l199-124a27 27 0 0 1 30-2l223 111q27 16 7 32l-201 89a34 34 0 0 1-26-1l-229-78q-28-11-3-27z" fill="#fff4dd" stroke="#e7b787" stroke-width="4"/>
+  <path d="M691 247l185-116 221 111-191 82z" fill="#f5d4a7" stroke="#e2a371" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M746 247l135-81 160 78-135 56z" fill="#fff7e8" stroke="#d5a17d" stroke-width="3" stroke-dasharray="6 5"/>
+  <g fill="none" stroke="#fff7ea" stroke-width="3" opacity=".8">
+    <path d="M728 225l44 19m-7-42 44 19m-7-42 44 19m-8-41 43 18M721 257l31-20m7 33 31-20m10 34 31-20m7 32 30-20m10 34 30-20m58 10-22-20m59 5-23-20m59 5-22-20m59 4-23-20m28-23-38 16m-2-35-39 17m1-37-39 17m-1-36-37 17"/>
+  </g>
+  <g transform="translate(790 75) rotate(-14)">
+    <rect x="1" y="11" width="112" height="129" rx="27" fill="#b66c40" opacity=".25"/>
+    <rect x="0" y="8" width="106" height="126" rx="25" fill="#d6ae89" stroke="#bd8458" stroke-width="3"/>
+    <rect width="106" height="116" rx="25" fill="url(#die)" stroke="#f1c69f" stroke-width="3"/>
+    <g fill="#b94c25">
+      <circle cx="28" cy="28" r="8"/><circle cx="78" cy="28" r="8"/><circle cx="53" cy="58" r="8"/>
+      <circle cx="28" cy="88" r="8"/><circle cx="78" cy="88" r="8"/>
+    </g>
+  </g>
+  <g transform="translate(974 81)">
+    <ellipse cx="0" cy="157" rx="52" ry="17" fill="#835336" opacity=".2"/>
+    <path d="M-43 145c0-13 12-22 23-41 7-13 6-28 1-40h38c-5 12-6 27 1 40 11 19 23 28 23 41 0 20-86 20-86 0Z" fill="url(#orange)" stroke="#ad4827" stroke-width="3"/>
+    <circle cy="43" r="30" fill="url(#orange)" stroke="#ad4827" stroke-width="3"/>
+    <ellipse cx="-9" cy="33" rx="10" ry="7" fill="#ffe8c7" opacity=".75"/>
+    <path d="M-34 141q33 14 68 0" fill="none" stroke="#ffcb94" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(1047 271)">
+    <path d="M-24 0v12c0 12 48 12 48 0V0" fill="#bd7626"/>
+    <ellipse rx="24" ry="10" fill="#f5bd54" stroke="#bd7626" stroke-width="2"/>
+    <ellipse rx="15" ry="5.5" fill="none" stroke="#ffed9e" stroke-width="2"/>
+    <path d="M19 19v12c0 12 48 12 48 0V19" fill="#bd7626"/>
+    <ellipse cx="43" cy="19" rx="24" ry="10" fill="#ffd579" stroke="#bd7626" stroke-width="2"/>
+    <ellipse cx="43" cy="19" rx="15" ry="5.5" fill="none" stroke="#fff1ae" stroke-width="2"/>
+  </g>
+  <g fill="#b45729">
+    <path d="M1081 100l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/>
+    <path d="M729 118l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" opacity=".7"/>
+    <circle cx="1044" cy="83" r="3"/><circle cx="1112" cy="146" r="3"/>
+  </g>
+</svg>
