@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1536" viewBox="0 0 2048 1536">
+<defs><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffef5"/><stop offset="1" stop-color="#f5f0df"/></linearGradient><linearGradient id="blue" x2="0" y2="1"><stop stop-color="#6080b4" stop-opacity=".32"/><stop offset="1" stop-color="#b8cce0" stop-opacity=".04"/></linearGradient><pattern id="grain" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M0 0H64M0 0V64" fill="none" stroke="#b9b9a7" stroke-opacity=".08"/></pattern><pattern id="windows" width="16" height="22" patternUnits="userSpaceOnUse"><rect x="6" y="6" width="3" height="8" fill="#f7fcff" fill-opacity=".6"/></pattern><g id="sky"><path d="M0 220V110H45V65H80V20H100V80H155V130H185V45H210V0H230V45H258V140H290V85H325V60H350V160H390V100H430V130H460V35H475V5H490V35H520V110H555V70H595V30H615V70H645V140H680V105H720V220Z" fill="url(#blue)"/><path d="M30 100H77V218H30ZM190 65H252V218H190ZM465 55H515V218H465ZM560 85H638V218H560Z" fill="url(#windows)" opacity=".5"/></g></defs>
+<rect width="2048" height="1536" rx="22" fill="url(#paper)"/><rect x="12" y="12" width="2024" height="1512" rx="16" fill="url(#grain)" stroke="#cfbd8f" stroke-width="4"/>
+
+<g opacity=".65" stroke="#c0ac82" stroke-width="2">
+<path d="M850 202 915 164 970 195V386L900 414 850 384Z" fill="#c3cecc"/><path d="M915 164V354L900 414M850 202 900 228 970 195" fill="none"/>
+<path d="M965 115 1022 85 1080 118V350L1024 380 965 350Z" fill="#9baeb3"/><path d="M1022 85V319L1024 380M965 115 1024 145 1080 118" fill="none"/>
+<path d="M1082 175 1148 140 1207 173V382L1145 415 1082 382Z" fill="#cbd1c9"/><path d="M1148 140V353L1145 415M1082 175 1145 204 1207 173" fill="none"/>
+<path d="M865 240 900 257M865 275 900 292M865 310 900 327M979 164 1020 184M979 205 1020 225M979 246 1020 266M979 287 1020 307M1097 218 1138 238M1097 259 1138 279M1097 300 1138 320M1097 341 1138 361" stroke="#fcf6d9" stroke-width="5"/>
+</g><g opacity=".72"><ellipse cx="1024" cy="1285" rx="128" ry="60" fill="#e4d6b8" stroke="#c0a168" stroke-width="4"/><ellipse cx="1024" cy="1272" rx="64" ry="32" fill="#9ebdc1" stroke="#c4b18b" stroke-width="7"/><path d="M1010 1272Q1024 1190 1038 1272M997 1272Q1024 1220 1051 1272" fill="none" stroke="#e4f2ea" stroke-width="4"/><g fill="#a2b69c"><circle cx="861" cy="1283" r="19"/><circle cx="1187" cy="1283" r="19"/></g></g>
+<path d="M790 720H1258M790 820H1258" stroke="#c6a861" stroke-width="3"/>
+<text x="1024" y="764" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="66" font-weight="900" fill="#d3a432" stroke="#5c4a28" stroke-width="1.5">超级地产大亨</text>
+<text x="1024" y="802" text-anchor="middle" font-family="Georgia,serif" font-size="18" letter-spacing="7" fill="#58769c">ZILLIONAIRE</text>
+</svg>

@@ -1,0 +1,12 @@
+街角好买卖 · Market Stroll
+为《超级地产大亨》新作的四拍摇摆小品。原声钢琴奏出跳音旋律、交替低音与反拍和弦，无人声或合成器音轨。
+
+Instrument recording: Salamander Grand Piano v3 — Alexander Holm.
+Source: https://archive.org/details/SalamanderGrandPianoV3
+FLAC distribution: https://github.com/sfzinstruments/SalamanderGrandPiano
+License: Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+
+Changes: selected soft piano notes were pitched and sequenced into an original
+composition, with individual note releases, stereo room reflections, gentle EQ
+and an AAC mixdown. The original sampler bank is not distributed with the game.

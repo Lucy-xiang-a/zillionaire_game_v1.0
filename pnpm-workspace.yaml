@@ -1,0 +1,7 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: true
+cacheDir: .sites-runtime/pnpm-store/policy-cache
+packageImportMethod: auto
+storeDir: .sites-runtime/pnpm-store

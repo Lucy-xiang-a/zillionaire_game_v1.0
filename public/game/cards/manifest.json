@@ -1,0 +1,466 @@
+[
+  {
+    "id": "investment-aviation-transport",
+    "path": "/game/cards/investment-aviation-transport.svg",
+    "width": 593,
+    "height": 940,
+    "bytes": 911331,
+    "paths": 2351
+  },
+  {
+    "id": "investment-construction",
+    "path": "/game/cards/investment-construction.svg",
+    "width": 601,
+    "height": 940,
+    "bytes": 916270,
+    "paths": 2001
+  },
+  {
+    "id": "investment-continental-transport",
+    "path": "/game/cards/investment-continental-transport.svg",
+    "width": 579,
+    "height": 940,
+    "bytes": 1048356,
+    "paths": 2568
+  },
+  {
+    "id": "investment-mortgage-back",
+    "path": "/game/cards/investment-mortgage-back.svg",
+    "width": 443,
+    "height": 720,
+    "bytes": 843198,
+    "paths": 1949
+  },
+  {
+    "id": "investment-nuclear",
+    "path": "/game/cards/investment-nuclear.svg",
+    "width": 603,
+    "height": 940,
+    "bytes": 1230130,
+    "paths": 3263
+  },
+  {
+    "id": "investment-ocean-transport",
+    "path": "/game/cards/investment-ocean-transport.svg",
+    "width": 622,
+    "height": 940,
+    "bytes": 1192149,
+    "paths": 2942
+  },
+  {
+    "id": "investment-television",
+    "path": "/game/cards/investment-television.svg",
+    "width": 620,
+    "height": 940,
+    "bytes": 878185,
+    "paths": 1928
+  },
+  {
+    "id": "investment-wastewater",
+    "path": "/game/cards/investment-wastewater.svg",
+    "width": 611,
+    "height": 940,
+    "bytes": 1195519,
+    "paths": 2884
+  },
+  {
+    "id": "lucky-back",
+    "path": "/game/cards/lucky-back.svg",
+    "width": 470,
+    "height": 720,
+    "bytes": 1600480,
+    "paths": 3819
+  },
+  {
+    "id": "lucky-invoice",
+    "path": "/game/cards/lucky-invoice.svg",
+    "width": 451,
+    "height": 720,
+    "bytes": 898072,
+    "paths": 2307
+  },
+  {
+    "id": "lucky-jiuzhaigou",
+    "path": "/game/cards/lucky-jiuzhaigou.svg",
+    "width": 472,
+    "height": 720,
+    "bytes": 895902,
+    "paths": 2342
+  },
+  {
+    "id": "mortgage-beijing",
+    "path": "/game/cards/mortgage-beijing.svg",
+    "width": 464,
+    "height": 720,
+    "bytes": 808167,
+    "paths": 1939
+  },
+  {
+    "id": "mortgage-changsha",
+    "path": "/game/cards/mortgage-changsha.svg",
+    "width": 459,
+    "height": 720,
+    "bytes": 706093,
+    "paths": 1743
+  },
+  {
+    "id": "mortgage-chengdu",
+    "path": "/game/cards/mortgage-chengdu.svg",
+    "width": 433,
+    "height": 720,
+    "bytes": 834122,
+    "paths": 2059
+  },
+  {
+    "id": "mortgage-chongqing",
+    "path": "/game/cards/mortgage-chongqing.svg",
+    "width": 433,
+    "height": 720,
+    "bytes": 765372,
+    "paths": 1721
+  },
+  {
+    "id": "mortgage-dalian",
+    "path": "/game/cards/mortgage-dalian.svg",
+    "width": 468,
+    "height": 720,
+    "bytes": 971813,
+    "paths": 2224
+  },
+  {
+    "id": "mortgage-diaoyu",
+    "path": "/game/cards/mortgage-diaoyu.svg",
+    "width": 445,
+    "height": 720,
+    "bytes": 837395,
+    "paths": 1919
+  },
+  {
+    "id": "mortgage-guiyang",
+    "path": "/game/cards/mortgage-guiyang.svg",
+    "width": 459,
+    "height": 720,
+    "bytes": 901550,
+    "paths": 2156
+  },
+  {
+    "id": "mortgage-hangzhou",
+    "path": "/game/cards/mortgage-hangzhou.svg",
+    "width": 438,
+    "height": 720,
+    "bytes": 1821687,
+    "paths": 4290
+  },
+  {
+    "id": "mortgage-hongkong",
+    "path": "/game/cards/mortgage-hongkong.svg",
+    "width": 447,
+    "height": 720,
+    "bytes": 943542,
+    "paths": 2182
+  },
+  {
+    "id": "mortgage-lanzhou",
+    "path": "/game/cards/mortgage-lanzhou.svg",
+    "width": 444,
+    "height": 720,
+    "bytes": 701929,
+    "paths": 1653
+  },
+  {
+    "id": "mortgage-lasa",
+    "path": "/game/cards/mortgage-lasa.svg",
+    "width": 449,
+    "height": 720,
+    "bytes": 644355,
+    "paths": 1609
+  },
+  {
+    "id": "mortgage-macau",
+    "path": "/game/cards/mortgage-macau.svg",
+    "width": 442,
+    "height": 720,
+    "bytes": 852637,
+    "paths": 2025
+  },
+  {
+    "id": "mortgage-nanjing",
+    "path": "/game/cards/mortgage-nanjing.svg",
+    "width": 447,
+    "height": 720,
+    "bytes": 1558222,
+    "paths": 3684
+  },
+  {
+    "id": "mortgage-sanya",
+    "path": "/game/cards/mortgage-sanya.svg",
+    "width": 444,
+    "height": 720,
+    "bytes": 791524,
+    "paths": 1846
+  },
+  {
+    "id": "mortgage-shanghai",
+    "path": "/game/cards/mortgage-shanghai.svg",
+    "width": 450,
+    "height": 720,
+    "bytes": 963816,
+    "paths": 2121
+  },
+  {
+    "id": "mortgage-shenyang",
+    "path": "/game/cards/mortgage-shenyang.svg",
+    "width": 470,
+    "height": 720,
+    "bytes": 969644,
+    "paths": 2193
+  },
+  {
+    "id": "mortgage-shenzhen",
+    "path": "/game/cards/mortgage-shenzhen.svg",
+    "width": 441,
+    "height": 720,
+    "bytes": 841553,
+    "paths": 1903
+  },
+  {
+    "id": "mortgage-suzhou",
+    "path": "/game/cards/mortgage-suzhou.svg",
+    "width": 434,
+    "height": 720,
+    "bytes": 1460566,
+    "paths": 3514
+  },
+  {
+    "id": "mortgage-taibei",
+    "path": "/game/cards/mortgage-taibei.svg",
+    "width": 437,
+    "height": 720,
+    "bytes": 2054437,
+    "paths": 4382
+  },
+  {
+    "id": "mortgage-tianjin",
+    "path": "/game/cards/mortgage-tianjin.svg",
+    "width": 486,
+    "height": 720,
+    "bytes": 935312,
+    "paths": 2182
+  },
+  {
+    "id": "mortgage-xiamen",
+    "path": "/game/cards/mortgage-xiamen.svg",
+    "width": 449,
+    "height": 720,
+    "bytes": 1709044,
+    "paths": 3774
+  },
+  {
+    "id": "mortgage-yinchuan",
+    "path": "/game/cards/mortgage-yinchuan.svg",
+    "width": 447,
+    "height": 720,
+    "bytes": 628524,
+    "paths": 1601
+  },
+  {
+    "id": "news-back",
+    "path": "/game/cards/news-back.svg",
+    "width": 486,
+    "height": 720,
+    "bytes": 746311,
+    "paths": 1912
+  },
+  {
+    "id": "news-manage-badly",
+    "path": "/game/cards/news-manage-badly.svg",
+    "width": 483,
+    "height": 720,
+    "bytes": 932576,
+    "paths": 2200
+  },
+  {
+    "id": "property-beijing",
+    "path": "/game/cards/property-beijing.svg",
+    "width": 616,
+    "height": 940,
+    "bytes": 1237619,
+    "paths": 2674
+  },
+  {
+    "id": "property-changsha",
+    "path": "/game/cards/property-changsha.svg",
+    "width": 623,
+    "height": 940,
+    "bytes": 1089516,
+    "paths": 2554
+  },
+  {
+    "id": "property-chengdu",
+    "path": "/game/cards/property-chengdu.svg",
+    "width": 616,
+    "height": 940,
+    "bytes": 829563,
+    "paths": 1820
+  },
+  {
+    "id": "property-chongqing",
+    "path": "/game/cards/property-chongqing.svg",
+    "width": 617,
+    "height": 940,
+    "bytes": 1650965,
+    "paths": 4201
+  },
+  {
+    "id": "property-dalian",
+    "path": "/game/cards/property-dalian.svg",
+    "width": 620,
+    "height": 940,
+    "bytes": 1691315,
+    "paths": 4302
+  },
+  {
+    "id": "property-diaoyu",
+    "path": "/game/cards/property-diaoyu.svg",
+    "width": 612,
+    "height": 940,
+    "bytes": 846967,
+    "paths": 1916
+  },
+  {
+    "id": "property-guangzhou",
+    "path": "/game/cards/property-guangzhou.svg",
+    "width": 618,
+    "height": 940,
+    "bytes": 674136,
+    "paths": 1666
+  },
+  {
+    "id": "property-guiyang",
+    "path": "/game/cards/property-guiyang.svg",
+    "width": 619,
+    "height": 940,
+    "bytes": 1531938,
+    "paths": 3490
+  },
+  {
+    "id": "property-hangzhou",
+    "path": "/game/cards/property-hangzhou.svg",
+    "width": 670,
+    "height": 940,
+    "bytes": 1200268,
+    "paths": 2674
+  },
+  {
+    "id": "property-hongkong",
+    "path": "/game/cards/property-hongkong.svg",
+    "width": 617,
+    "height": 940,
+    "bytes": 1157270,
+    "paths": 2743
+  },
+  {
+    "id": "property-lanzhou",
+    "path": "/game/cards/property-lanzhou.svg",
+    "width": 628,
+    "height": 940,
+    "bytes": 959245,
+    "paths": 2425
+  },
+  {
+    "id": "property-lasa",
+    "path": "/game/cards/property-lasa.svg",
+    "width": 611,
+    "height": 940,
+    "bytes": 1020749,
+    "paths": 2302
+  },
+  {
+    "id": "property-macau",
+    "path": "/game/cards/property-macau.svg",
+    "width": 646,
+    "height": 940,
+    "bytes": 891310,
+    "paths": 2084
+  },
+  {
+    "id": "property-nanjing",
+    "path": "/game/cards/property-nanjing.svg",
+    "width": 619,
+    "height": 940,
+    "bytes": 1274822,
+    "paths": 2764
+  },
+  {
+    "id": "property-sanya",
+    "path": "/game/cards/property-sanya.svg",
+    "width": 621,
+    "height": 940,
+    "bytes": 720438,
+    "paths": 1769
+  },
+  {
+    "id": "property-shanghai",
+    "path": "/game/cards/property-shanghai.svg",
+    "width": 598,
+    "height": 940,
+    "bytes": 1127622,
+    "paths": 2570
+  },
+  {
+    "id": "property-shenyang",
+    "path": "/game/cards/property-shenyang.svg",
+    "width": 619,
+    "height": 940,
+    "bytes": 1533679,
+    "paths": 3291
+  },
+  {
+    "id": "property-shenzhen",
+    "path": "/game/cards/property-shenzhen.svg",
+    "width": 615,
+    "height": 940,
+    "bytes": 703025,
+    "paths": 1785
+  },
+  {
+    "id": "property-suzhou",
+    "path": "/game/cards/property-suzhou.svg",
+    "width": 618,
+    "height": 940,
+    "bytes": 1152977,
+    "paths": 2679
+  },
+  {
+    "id": "property-taibei",
+    "path": "/game/cards/property-taibei.svg",
+    "width": 628,
+    "height": 940,
+    "bytes": 1210548,
+    "paths": 2678
+  },
+  {
+    "id": "property-tianjin",
+    "path": "/game/cards/property-tianjin.svg",
+    "width": 609,
+    "height": 940,
+    "bytes": 1165559,
+    "paths": 2550
+  },
+  {
+    "id": "property-xiamen",
+    "path": "/game/cards/property-xiamen.svg",
+    "width": 631,
+    "height": 940,
+    "bytes": 1205736,
+    "paths": 2732
+  },
+  {
+    "id": "property-yinchuan",
+    "path": "/game/cards/property-yinchuan.svg",
+    "width": 624,
+    "height": 940,
+    "bytes": 969405,
+    "paths": 2362
+  }
+]

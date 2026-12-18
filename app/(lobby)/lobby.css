@@ -1,0 +1,20 @@
+.lobby-stage { min-height:100svh; background:#fdf9f1; }
+.lobby-setup-content { width:100%; min-width:0; }
+.lobby-setup-content .setup-card {
+  max-height:none; width:100%; overflow:visible; padding:0; border:0; background:transparent; box-shadow:none;
+}
+.lobby-setup-content .setup-field, .lobby-setup-content legend { color:#756556; font-size:13px; font-weight:650; }
+.lobby-setup-content .setup-field input { min-height:52px; font-size:16px; border:2px solid #ede1d4; background:#fdf9f2; }
+.lobby-setup-content .setup-actions { margin-top:26px; }
+.lobby-setup-content .setup-primary { min-height:54px; font-size:16px; }
+.lobby-setup-content > [role=alert] { color:#a54132; padding:12px; }
+.setup-replace-save { margin-top:20px; padding:13px; border:1px solid #eed2b7; border-radius:18px; background:#fff3e5; }
+.setup-replace-save p { margin:0; color:#724331; font-size:14px; }
+.lobby-setup-content .setup-replace-save .setup-actions { margin-top:12px; }
+@media (max-width:440px) {
+  .lobby-setup-content .setup-actions button { flex:1 1 auto; }
+}
+@media(max-height:580px) and (min-width:701px) {
+  .lobby-setup-content .setup-card fieldset { margin-top:12px; }
+  .lobby-setup-content .setup-actions { margin-top:16px; }
+}

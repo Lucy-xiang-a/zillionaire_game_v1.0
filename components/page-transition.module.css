@@ -1,0 +1,22 @@
+.content { min-height:100svh; }
+/* Only opacity changes: the WebGL viewport and all fixed sheets keep their
+   original geometry and containing blocks throughout navigation. */
+.cover { position:fixed; inset:0; z-index:10000; background:#fff9f3; opacity:1; pointer-events:auto; }
+.cover[data-phase="idle"] { opacity:0; visibility:hidden; pointer-events:none; }
+.cover[data-phase="covering"] { animation:cover-in 120ms cubic-bezier(.22,.72,.22,1) both; }
+.cover[data-phase="revealing"] { animation:cover-out 160ms cubic-bezier(.22,.72,.22,1) both; }
+@keyframes cover-in { from { opacity:0; } to { opacity:1; } }
+@keyframes cover-out { from { opacity:1; } to { opacity:0; } }
+.progress { position:absolute; top:0; left:0; right:0; height:3px; overflow:hidden; background:#f9e7d6; }
+.progress span { display:block; width:32%; height:100%; background:#f68d43; border-radius:3px; animation:progress 1.2s ease-in-out infinite; }
+@keyframes progress { from { transform:translateX(-100%); } to { transform:translateX(420%); } }
+.failure { position:absolute; inset:0; display:flex; justify-content:center; align-items:center; align-content:center; flex-wrap:wrap; gap:12px; padding:24px; text-align:center; }
+.failure p { width:100%; margin:0 0 12px; color:#756556; }
+.failure button { min-width:100px; min-height:44px; padding:10px 20px; border:1px solid #edd8c4; border-radius:16px; background:#fff; color:#755947; }
+.failure button:first-of-type { background:#f68d43; border-color:#f68d43; color:#fff; }
+.announcement { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+@media(prefers-reduced-motion:reduce) {
+  .cover[data-phase="covering"] { animation:none; }
+  .cover[data-phase="revealing"] { animation-duration:80ms!important; }
+  .progress span { animation:none; width:100%; opacity:.6; }
+}
